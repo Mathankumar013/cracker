@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "storage_key": "fc_reviews_v1",
+    "note": "Seed review database. Browsers cannot write to disk from a static page, so newly submitted reviews are persisted to localStorage under storage_key and merged with this file at runtime. To make a review permanent, copy it from the browser console (FCReviews.export()) into the reviews array below."
+  },
+  "reviews": [
+    {
+      "id": "rv-1001",
+      "product_slug": "golden-comet-sparkler-pack",
+      "product_name": "Golden Comet Sparkler Pack",
+      "name": "Rohit Verma",
+      "email": "rohit.verma@example.com",
+      "rating": 5,
+      "time": "2026-01-28T10:24:00",
+      "description": "Ordered two boxes for my sister's wedding send-off. The burn time is genuinely a full minute and the gold tone photographed beautifully. Zero duds across eighty sticks.",
+      "verified": true
+    },
+    {
+      "id": "rv-1002",
+      "product_slug": "golden-comet-sparkler-pack",
+      "product_name": "Golden Comet Sparkler Pack",
+      "name": "Meera Krishnan",
+      "email": "meera.k@example.com",
+      "rating": 5,
+      "time": "2026-01-14T18:05:00",
+      "description": "Very little smoke compared to the local market sparklers, which mattered because we lit them indoors on the balcony. Packaging was sealed and dry.",
+      "verified": true
+    },
+    {
+      "id": "rv-1003",
+      "product_slug": "golden-comet-sparkler-pack",
+      "product_name": "Golden Comet Sparkler Pack",
+      "name": "Arjun Desai",
+      "email": "arjun.d@example.com",
+      "rating": 4,
+      "time": "2025-12-30T09:40:00",
+      "description": "Excellent quality, though I wish the box came with a few extra safety gloves. Delivery arrived a day early.",
+      "verified": true
+    },
+    {
+      "id": "rv-1004",
+      "product_slug": "thunderbolt-aerial-shell-24-shot",
+      "product_name": "Thunderbolt Aerial Shell 24-Shot",
+      "name": "Daniel Whitmore",
+      "email": "d.whitmore@example.com",
+      "rating": 5,
+      "time": "2026-02-02T20:15:00",
+      "description": "Used this as the centrepiece of a corporate launch. Break height was consistent on every shell and the rack held firm. Professional results from a consumer product.",
+      "verified": true
+    },
+    {
+      "id": "rv-1005",
+      "product_slug": "thunderbolt-aerial-shell-24-shot",
+      "product_name": "Thunderbolt Aerial Shell 24-Shot",
+      "name": "Sanjay Iyer",
+      "email": "sanjay.iyer@example.com",
+      "rating": 5,
+      "time": "2026-01-09T21:50:00",
+      "description": "Worth every rupee. The willow effects lingered far longer than I expected and the crackling finale drew applause from the whole street.",
+      "verified": true
+    },
+    {
+      "id": "rv-1006",
+      "product_slug": "wedding-hand-sparkler-50pc",
+      "product_name": "Wedding Hand Sparkler 50pc",
+      "name": "Ananya Sharma",
+      "email": "ananya.sharma@example.com",
+      "rating": 5,
+      "time": "2026-01-22T16:30:00",
+      "description": "I plan weddings for a living and these are now my default. The wooden handles stay cool and the presentation box looks premium on the guest table.",
+      "verified": true
+    },
+    {
+      "id": "rv-1007",
+      "product_slug": "wedding-hand-sparkler-50pc",
+      "product_name": "Wedding Hand Sparkler 50pc",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "rating": 4,
+      "time": "2025-12-18T12:12:00",
+      "description": "Great value for fifty pieces. A couple took an extra second to catch but all of them lit eventually.",
+      "verified": true
+    },
+    {
+      "id": "rv-1008",
+      "product_slug": "platinum-ice-sparkler-set",
+      "product_name": "Platinum Ice Sparkler Set",
+      "name": "Kenji Mori",
+      "email": "kenji.mori@example.com",
+      "rating": 5,
+      "time": "2026-02-05T19:00:00",
+      "description": "The cold spark claim is real. We ran these on a cake table indoors and there was no heat and no alarm trigger. Impressive engineering.",
+      "verified": true
+    },
+    {
+      "id": "rv-1009",
+      "product_slug": "platinum-ice-sparkler-set",
+      "product_name": "Platinum Ice Sparkler Set",
+      "name": "Fatima Sheikh",
+      "email": "fatima.s@example.com",
+      "rating": 5,
+      "time": "2026-01-11T14:45:00",
+      "description": "Perfect for a bottle-service reveal at our lounge. Bright white plume, no residue on the floor afterwards.",
+      "verified": true
+    },
+    {
+      "id": "rv-1010",
+      "product_slug": "sky-blaze-rocket-set-of-6",
+      "product_name": "Sky Blaze Rocket Set of 6",
+      "name": "Marcus Lee",
+      "email": "marcus.lee@example.com",
+      "rating": 4,
+      "time": "2026-01-19T22:05:00",
+      "description": "The included launch tube is a thoughtful touch. Whistle is loud and the bursts were wide. One rocket drifted in the wind, so give yourself clearance.",
+      "verified": true
+    },
+    {
+      "id": "rv-1011",
+      "product_slug": "festival-mega-celebration-box",
+      "product_name": "Festival Mega Celebration Box",
+      "name": "Lakshmi Raghavan",
+      "email": "lakshmi.r@example.com",
+      "rating": 5,
+      "time": "2026-02-08T18:20:00",
+      "description": "This box ran our entire Diwali evening. The printed running sheet meant nobody had to guess what to light next. The children loved the early trays.",
+      "verified": true
+    },
+    {
+      "id": "rv-1012",
+      "product_slug": "festival-mega-celebration-box",
+      "product_name": "Festival Mega Celebration Box",
+      "name": "Vikram Patel",
+      "email": "vikram.patel@example.com",
+      "rating": 5,
+      "time": "2025-12-27T17:35:00",
+      "description": "Bought it for three families to share. Twenty-five minutes of continuous display and still had a few sparklers left over. Outstanding value.",
+      "verified": true
+    },
+    {
+      "id": "rv-1013",
+      "product_slug": "grand-finale-party-cake-200",
+      "product_name": "Grand Finale Party Cake 200",
+      "name": "Rebecca Colton",
+      "email": "r.colton@example.com",
+      "rating": 5,
+      "time": "2026-01-02T00:10:00",
+      "description": "Fired this at midnight on New Year. Ninety seconds of absolute chaos in the best way. Needs a genuinely flat surface, so plan the placement.",
+      "verified": true
+    },
+    {
+      "id": "rv-1014",
+      "product_slug": "chakkar-deluxe-spinner-24",
+      "product_name": "Chakkar Deluxe Spinner 24",
+      "name": "Deepak Menon",
+      "email": "deepak.menon@example.com",
+      "rating": 5,
+      "time": "2026-01-25T19:55:00",
+      "description": "Traditional chakkars but the three-colour phase is a lovely upgrade. Spins fast and long on concrete. Box of twenty-four lasted the whole evening.",
+      "verified": true
+    },
+    {
+      "id": "rv-1015",
+      "product_slug": "golden-palm-fountain-tower",
+      "product_name": "Golden Palm Fountain Tower",
+      "name": "Nisha Bhatt",
+      "email": "nisha.bhatt@example.com",
+      "rating": 5,
+      "time": "2026-02-01T20:40:00",
+      "description": "The palm canopy effect is stunning and lasts a genuine 75 seconds. Made a perfect centrepiece for our courtyard. Very stable base.",
+      "verified": true
+    },
+    {
+      "id": "rv-1016",
+      "product_slug": "royal-roman-candle-10-ball",
+      "product_name": "Royal Roman Candle 10-Ball",
+      "name": "Imran Qureshi",
+      "email": "imran.q@example.com",
+      "rating": 5,
+      "time": "2026-01-16T21:15:00",
+      "description": "Colour order is consistent shot to shot, which makes it easy to choreograph alongside other items. Casing stayed cool enough to hold safely.",
+      "verified": true
+    },
+    {
+      "id": "rv-1017",
+      "product_slug": "diwali-deepavali-diya-combo",
+      "product_name": "Diwali Deepavali Diya Combo",
+      "name": "Sunita Agarwal",
+      "email": "sunita.a@example.com",
+      "rating": 5,
+      "time": "2025-12-21T15:25:00",
+      "description": "The clay diyas are properly hand-thrown, not moulded. Gifted one set and kept one. The decorated box needed no extra wrapping.",
+      "verified": true
+    },
+    {
+      "id": "rv-1018",
+      "product_slug": "crimson-roar-fountain-xl",
+      "product_name": "Crimson Roar Fountain XL",
+      "name": "Tom Hartley",
+      "email": "tom.hartley@example.com",
+      "rating": 4,
+      "time": "2026-01-07T20:00:00",
+      "description": "Big, bright and did not shift an inch on the paving. A full minute of output for the price is hard to beat.",
+      "verified": true
+    },
+    {
+      "id": "rv-1019",
+      "product_slug": "mini-star-kids-sparkler-box",
+      "product_name": "Mini Star Kids Sparkler Box",
+      "name": "Kavya Reddy",
+      "email": "kavya.reddy@example.com",
+      "rating": 4,
+      "time": "2026-01-30T17:10:00",
+      "description": "Exactly what I wanted for a six year old. Cool burn, long handle and no sudden bangs. Sixty pieces is plenty for a small party.",
+      "verified": true
+    },
+    {
+      "id": "rv-1020",
+      "product_slug": "harbour-light-shell-battery",
+      "product_name": "Harbour Light Shell Battery",
+      "name": "Gregory Sandoval",
+      "email": "g.sandoval@example.com",
+      "rating": 5,
+      "time": "2026-02-04T21:30:00",
+      "description": "Fired it over a lake and the reflection doubled the whole show. The blues held their saturation far better than any battery I have used.",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login — FireCracker</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body data-page="admin-login">
+
+<div class="ad-login">
+  <div class="ad-login-card">
+    <div class="ad-login-brand">
+      <span class="logo-mark" id="adLoginMark"></span>
+      <span class="logo-text">Fire<span>Cracker</span><small>Admin Console</small></span>
+    </div>
+    <h1>Welcome back</h1>
+    <p class="ad-login-sub">Sign in to manage products, orders and store settings.</p>
+
+    <form id="adLoginForm" novalidate>
+      <div class="form-field">
+        <label>Username <span>*</span></label>
+        <input type="text" id="adUser" placeholder="admin" autocomplete="username">
+      </div>
+      <div class="form-field">
+        <label>Password <span>*</span></label>
+        <div class="ad-pass">
+          <input type="password" id="adPass" placeholder="••••••••" autocomplete="current-password">
+          <button type="button" id="adEye" aria-label="Show password"></button>
+        </div>
+      </div>
+      <div class="ad-login-row">
+        <label class="check-row" style="margin:0"><input type="checkbox" checked> <span>Remember me</span></label>
+        <a href="index.html">Back to store</a>
+      </div>
+      <div class="ad-error" id="adError"></div>
+      <button type="submit" class="btn btn-primary btn-block" id="adSubmit">Sign In</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

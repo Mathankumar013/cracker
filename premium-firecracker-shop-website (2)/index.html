@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FireCracker — Premium Fireworks & Festival Crackers Store</title>
+<meta name="description" content="Shop premium, safety-certified fireworks, sparklers, aerial shells, rockets and Diwali festival packs with free shipping over ₹4,999.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://images.pexels.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body data-page="home">
+
+<header id="site-header"></header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <canvas id="fireworks-canvas"></canvas>
+  <div class="float-layer" data-float-layer="7" style="z-index:2"></div>
+  <div class="swiper hero-swiper">
+    <div class="swiper-wrapper hero-track"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+  <button class="hero-nav hero-prev" aria-label="Previous"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+  <button class="hero-nav hero-next" aria-label="Next"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</section>
+
+<!-- ================= FEATURE STRIP ================= -->
+<section class="feature-strip">
+  <div class="container">
+    <div class="fs-grid" id="featureStrip" data-aos="fade-up"><div class="fs-track">
+      <div class="fs-item"><span class="fs-ic"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5h11v10H2z"/><path d="M13 10h4l4 3.2v3.3h-8"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span><div><h4>Free Insured Shipping</h4><p>On every order above ₹4,999</p></div></div>
+      <div class="fs-item"><span class="fs-ic"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 3 7.9 7 9 4-1.1 7-4.8 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h4>Safety Certified</h4><p>PESO / ISO 9001 approved</p></div></div>
+      <div class="fs-item"><span class="fs-ic"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="5"/><path d="m8 3 2 6M16 3l-2 6M12 13v4"/></svg></span><div><h4>27 Years Of Craft</h4><p>Hand-packed since 1998</p></div></div>
+      <div class="fs-item"><span class="fs-ic"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13.5" width="4" height="6" rx="2"/><rect x="17.5" y="13.5" width="4" height="6" rx="2"/></svg></span><div><h4>Expert Support</h4><p>Show designers on call</p></div></div>
+    </div><div class="fs-dots" id="fsDots"></div></div>
+  </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="section">
+  <div class="float-layer" data-float-layer="6"></div>
+  <div class="container">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="eyebrow"><i></i>Shop By Category</span>
+      <h2 class="sec-title">Featured <span>Cracker Categories</span></h2>
+      <p class="sec-sub">From gentle hand sparklers for the little ones to professional aerial shells for stadium finales.</p>
+    </div>
+    <div class="cat-grid" id="categoryGrid"></div>
+  </div>
+</section>
+
+<!-- ================= OFFER BANNER ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="offer-banner" data-aos="zoom-in">
+      <div class="float-layer" data-float-layer="6"></div>
+      <div class="ob-left">
+        <span class="hero-tag">Limited Time — Diwali Mega Sale</span>
+        <h3>Flat 50% Off On Festival Collection</h3>
+        <p>Use coupon <b style="color:#ffb300">FIRE50</b> at checkout. Free insured delivery, licensed hazmat courier and 24-hour dispatch on every festival box.</p>
+        <a href="products.html?filter=deals" class="btn btn-accent">Shop The Sale</a>
+      </div>
+      <div class="countdown" id="countdown"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= POPULAR / TABS ================= -->
+<section class="section bg-soft">
+  <div class="container">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="eyebrow"><i></i>Curated Selection</span>
+      <h2 class="sec-title">Popular <span>Products</span></h2>
+      <p class="sec-sub">The crackers our customers reach for again and again, season after season.</p>
+    </div>
+    <div class="tab-btns" data-aos="fade-up">
+      <button class="tab-btn active" data-t="popular">Popular</button>
+      <button class="tab-btn" data-t="best">Best Selling</button>
+      <button class="tab-btn" data-t="new">New Arrivals</button>
+      <button class="tab-btn" data-t="trending">Trending</button>
+    </div>
+    <div class="tab-panel active" id="p-popular"><div class="products-grid" id="popularGrid" data-needs-data></div></div>
+    <div class="tab-panel" id="p-best"><div class="products-grid" id="bestGrid"></div></div>
+    <div class="tab-panel" id="p-new"><div class="products-grid" id="newGrid"></div></div>
+    <div class="tab-panel" id="p-trending"><div class="products-grid" id="trendingGrid"></div></div>
+    <div class="text-center mt-40"><a href="products.html" class="btn btn-primary">View All Products</a></div>
+  </div>
+</section>
+
+<!-- ================= TODAY'S DEALS ================= -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="eyebrow"><i></i>Hurry, Ends Soon</span>
+      <h2 class="sec-title">Today's <span>Deals</span></h2>
+      <p class="sec-sub">Hand-picked discounts refreshed every morning at 9 AM.</p>
+    </div>
+    <div class="deal-wrap">
+      <div class="deal-feature" id="dealFeature" data-aos="fade-right"></div>
+      <div class="products-grid cols-3" id="dealsGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BRAND STORY ================= -->
+<section class="section bg-soft">
+  <div class="float-layer" data-float-layer="6"></div>
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-images" data-aos="fade-right">
+        <img src="https://images.pexels.com/photos/22361403/pexels-photo-22361403.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Aerial fireworks show">
+        <img src="https://images.pexels.com/photos/34416998/pexels-photo-34416998.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Golden sparkler">
+        <img src="https://images.pexels.com/photos/29629443/pexels-photo-29629443.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Diwali diya lamp">
+        <div class="story-badge"><b>27</b><span>Years of festival craftsmanship</span></div>
+      </div>
+      <div data-aos="fade-left">
+        <span class="eyebrow"><i></i>Our Brand Story</span>
+        <h2 class="sec-title">Crafting Sky <span>Spectacles</span> Since 1998</h2>
+        <p style="margin-bottom:18px">What began as a three-person workshop in Sivakasi is today a globally licensed manufacturer supplying wedding planners, city councils and stadium show designers across 30+ countries.</p>
+        <p style="margin-bottom:24px">Every shell is hand-packed, triple-tested and shipped in tamper-evident cases — because a celebration should only ever be remembered for the right reasons.</p>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Low-smoke, lead-free colour compositions</span></li>
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Recycled paper casings and biodegradable plugs</span></li>
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Fair-wage workshop, zero child labour policy</span></li>
+        </ul>
+        <a href="about.html" class="btn btn-primary mt-40">Discover Our Story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FESTIVAL COLLECTION ================= -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="eyebrow"><i></i>Festival Collection 2026</span>
+      <h2 class="sec-title">Celebrate The <span>Season In Style</span></h2>
+      <p class="sec-sub">Complete gift-ready boxes designed for Diwali, weddings and New Year countdowns.</p>
+    </div>
+    <div class="products-grid" id="festivalGrid"></div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="section bg-soft">
+  <div class="container">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="eyebrow"><i></i>Why Choose Us</span>
+      <h2 class="sec-title">Premium In Every <span>Single Spark</span></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-aos="fade-up"><span class="why-ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 3 7.9 7 9 4-1.1 7-4.8 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><h4>Certified Safe</h4><p>Every batch is lab-tested and shipped with full compliance documentation.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="90"><span class="why-ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7l8-4Z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg></span><h4>Premium Packaging</h4><p>Tamper-evident, moisture-sealed cases that arrive gift-ready.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="180"><span class="why-ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C9 4 4 9 4 16c0 2 1 4 1 4s7 1 11-3c3.5-3.5 4-13 4-13Z"/><path d="M5 20 14 11"/></svg></span><h4>Greener Formula</h4><p>40% less smoke and lead-free salts across the entire range.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="270"><span class="why-ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13.5" width="4" height="6" rx="2"/><rect x="17.5" y="13.5" width="4" height="6" rx="2"/></svg></span><h4>Show Designers</h4><p>Free choreography advice for weddings and large events.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="section stats">
+  <div class="container">
+    <div class="sec-head text-center" style="margin-left:auto;margin-right:auto" data-aos="fade-up">
+      <span class="eyebrow light"><i></i>By The Numbers</span>
+      <h2 class="sec-title" style="color:#fff">Trusted By <span>Two Million</span> Celebrations</h2>
+    </div>
+    <div class="stats-grid" data-aos="fade-up">
+      <div class="stat"><b><span data-count="2000000">0</span></b><span>Happy Customers</span></div>
+      <div class="stat"><b><span data-count="30">0</span></b><span>Premium Products</span></div>
+      <div class="stat"><b><span data-count="30" data-suffix="+">0</span></b><span>Countries Served</span></div>
+      <div class="stat"><b><span data-count="4200" data-suffix="+">0</span></b><span>Shows Designed</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="eyebrow"><i></i>Customer Love</span>
+      <h2 class="sec-title">What Our <span>Customers Say</span></h2>
+    </div>
+    <div class="swiper tm-swiper" data-aos="fade-up">
+      <div class="swiper-wrapper tm-track"></div>
+      <div class="swiper-pagination" style="position:static;margin-top:26px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INSTAGRAM ================= -->
+<section class="section bg-soft" style="padding-bottom:60px">
+  <div class="container">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="eyebrow"><i></i>@firecracker.shop</span>
+      <h2 class="sec-title">Follow Our <span>Festival Gallery</span></h2>
+    </div>
+    <div class="insta-grid" id="instaGrid"></div>
+  </div>
+</section>
+
+<!-- ================= CTA BAND ================= -->
+<section class="section" style="padding-top:30px">
+  <div class="container">
+    <div class="cta-band" data-aos="fade-up">
+      <div class="float-layer" data-float-layer="6"></div>
+      <div class="cta-copy">
+        <span class="eyebrow light"><i></i>Plan Your Show</span>
+        <h3>Let Our Designers Build Your Perfect Cracker List</h3>
+        <p>Tell us the venue, the guest count and the date — we will choreograph a sequence and quote it within 24 hours, free of charge.</p>
+      </div>
+      <div class="cta-act">
+        <a href="contact.html" class="btn btn-accent">Talk To A Designer</a>
+        <a href="products.html" class="btn btn-ghost-light">Browse Catalogue</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="site-footer"></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.tab-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        document.getElementById('p-' + b.dataset.t).classList.add('active');
+        if (window.AOS) AOS.refreshHard();
+      });
+    });
+  });
+</script>
+</body>
+</html>

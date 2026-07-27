@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout — FireCracker</title>
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body data-page="checkout">
+
+<header id="site-header"></header>
+
+<section class="page-hero" style="padding:70px 0">
+  <div class="float-layer" data-float-layer="7" style="z-index:2"></div>
+  <div class="container">
+    <h1 style="font-size:38px">Secure Checkout</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / <span>Checkout</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:60px">
+  <div class="container">
+    <form class="cart-layout checkout-form" id="checkoutForm">
+      <div>
+        <!-- BILLING -->
+        <div class="card-box" data-aos="fade-up">
+          <h3><i>1</i> Billing Details</h3>
+          <div class="form-grid">
+            <div class="form-field"><label>First Name <span>*</span></label><input type="text" id="fName" placeholder="John" required></div>
+            <div class="form-field"><label>Last Name <span>*</span></label><input type="text" id="lName" placeholder="Carter" required></div>
+            <div class="form-field"><label>Email Address <span>*</span></label><input type="email" id="email" placeholder="you@email.com" required></div>
+            <div class="form-field"><label>Phone <span>*</span></label><input type="tel" id="phone" placeholder="+91 98400 55123" required></div>
+            <div class="form-field full"><label>Street Address <span>*</span></label><input type="text" id="addr1" placeholder="House number and street name" required></div>
+            <div class="form-field"><label>City <span>*</span></label><input type="text" id="city" placeholder="City" required></div>
+            <div class="form-field"><label>State / Region <span>*</span></label><input type="text" id="state" placeholder="State" required></div>
+            <div class="form-field"><label>ZIP / Postcode <span>*</span></label><input type="text" id="zip" placeholder="626123" required></div>
+            <div class="form-field"><label>Country <span>*</span></label>
+              <select required><option>United States</option><option>India</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Singapore</option></select>
+            </div>
+          </div>
+        </div>
+
+        <!-- SHIPPING -->
+        <div class="card-box" data-aos="fade-up">
+          <h3><i>2</i> Shipping Details</h3>
+          <label class="check-row"><input type="checkbox" id="shipDifferent"> <span>Ship to a different address than billing</span></label>
+          <div id="shippingFields" style="display:none">
+            <div class="form-grid">
+              <div class="form-field"><label>Recipient Name</label><input type="text" placeholder="Full name"></div>
+              <div class="form-field"><label>Phone</label><input type="tel" placeholder="+1 555 000 1234"></div>
+              <div class="form-field full"><label>Shipping Address</label><input type="text" placeholder="House number and street name"></div>
+              <div class="form-field"><label>City</label><input type="text" placeholder="City"></div>
+              <div class="form-field"><label>ZIP / Postcode</label><input type="text" placeholder="626123"></div>
+            </div>
+          </div>
+          <div class="form-field full" style="margin-top:8px"><label>Order Notes (optional)</label><textarea placeholder="Delivery instructions, event date, gate access code..."></textarea></div>
+        </div>
+
+        <!-- PAYMENT -->
+        <div class="card-box" data-aos="fade-up">
+          <h3><i>3</i> Payment Method</h3>
+          <label class="pay-option active"><input type="radio" name="pay" value="cod" checked><div><h5>Cash On Delivery</h5><p>Pay the licensed courier in cash when your order arrives. Available on orders under ₹20,000. Please keep exact change ready.</p></div></label>
+          <p class="pay-note">Online payment options are temporarily unavailable. All orders are currently accepted on a Cash on Delivery basis only.</p>
+
+          <label class="check-row"><input type="checkbox" id="terms"> <span>I have read and agree to the <a href="#" style="color:var(--primary)">terms & conditions</a>, fireworks safety guidance and confirm I am 18 years or older. <span style="color:var(--primary)">*</span></span></label>
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:10px">Place Order Securely</button>
+        </div>
+      </div>
+
+      <aside id="checkoutSummary"></aside>
+    </form>
+  </div>
+</section>
+
+<footer id="site-footer"></footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

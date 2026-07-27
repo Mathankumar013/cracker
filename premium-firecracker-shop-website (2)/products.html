@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop All Fireworks — FireCracker</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body data-page="shop">
+
+<header id="site-header"></header>
+
+<section class="page-hero">
+  <div class="float-layer" data-float-layer="8" style="z-index:2"></div>
+  <div class="container">
+    <h1 data-aos="fade-up">Shop All Crackers</h1>
+    <div class="breadcrumb" data-aos="fade-up" data-aos-delay="80">
+      <a href="index.html">Home</a> / <span>Products</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:60px">
+  <div class="container">
+    <div class="shop-layout">
+
+      <!-- SIDEBAR FILTERS -->
+      <aside class="sidebar">
+        <div class="widget">
+          <div class="widget-head"><h4>Search Products</h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></div>
+          <div class="widget-body">
+            <input type="text" id="sidebarSearch" class="sidebar-search" placeholder="Try 'rocket' or 'sparkler'...">
+          </div>
+        </div>
+
+        <div class="widget">
+          <div class="widget-head"><h4>Categories</h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></div>
+          <div class="widget-body" id="filterCats"></div>
+        </div>
+
+        <div class="widget">
+          <div class="widget-head"><h4>Price Range</h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></div>
+          <div class="widget-body">
+            <input type="range" class="price-range" id="priceRange" min="500" max="20500" value="20500" step="100">
+            <div class="price-vals"><span id="priceMin">₹800</span><span id="priceMax">₹20,500</span></div>
+          </div>
+        </div>
+
+        <div class="widget">
+          <div class="widget-head"><h4>Brands</h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></div>
+          <div class="widget-body" id="filterBrands"></div>
+        </div>
+
+        <div class="widget">
+          <div class="widget-head"><h4>Availability</h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></div>
+          <div class="widget-body" id="filterAvail"></div>
+        </div>
+
+
+
+        <button class="btn btn-outline btn-block" id="clearFilters">Clear All Filters</button>
+
+        <div class="widget" style="background:linear-gradient(150deg,#1e3a8a,#111a3a);border:none;color:#fff;text-align:center">
+          <h4 style="color:#fff;font-size:19px;margin-bottom:8px">Need Help Choosing?</h4>
+          <p style="color:#c7cfe8;font-size:13.5px;margin-bottom:16px">Our show designers will build a custom cracker list for your event — free.</p>
+          <a href="contact.html" class="btn btn-accent btn-block">Talk To An Expert</a>
+        </div>
+      </aside>
+
+      <!-- PRODUCTS -->
+      <div>
+        <div class="active-chips" id="activeQuery" style="display:none"></div>
+        <div class="shop-toolbar">
+          <p id="resultInfo">Loading products…</p>
+          <div style="display:flex;gap:12px;align-items:center">
+            <select id="sortBy">
+              <option value="default">Default Sorting</option>
+              <option value="popular">Sort By Popularity</option>
+              <option value="rating">Sort By Rating</option>
+              <option value="low">Price: Low To High</option>
+              <option value="high">Price: High To Low</option>
+              <option value="discount">Biggest Discount</option>
+              <option value="name">Sort By Name</option>
+            </select>
+            <div class="view-toggle">
+              <button class="view-btn active" data-view="grid" aria-label="Grid view"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg></button>
+              <button class="view-btn" data-view="list" aria-label="List view"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid cols-3" id="shopGrid" data-needs-data></div>
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band" data-aos="fade-up">
+      <div class="float-layer" data-float-layer="6"></div>
+      <div class="cta-copy">
+        <span class="eyebrow light"><i></i>Bulk & Wholesale</span>
+        <h3>Ordering For An Event Or Reselling?</h3>
+        <p>Tiered pricing from 50 units, dedicated account management and licensed bulk logistics worldwide.</p>
+      </div>
+      <div class="cta-act"><a href="contact.html" class="btn btn-accent">Request A Quote</a></div>
+    </div>
+  </div>
+</section>
+
+<footer id="site-footer"></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
